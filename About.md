@@ -16,5 +16,6 @@ We want to ship it as soon as possible, but not before writing tests[unit and re
 Stay tuned to discover the latest news!
 
 ## The poeple behind it
-Alessandro Spallina : creator
+Alessandro Spallina : creator  
+
 Stefano Belli : main contributor
