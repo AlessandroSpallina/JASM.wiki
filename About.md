@@ -15,11 +15,11 @@ We want to ship it as soon as possible, but not before writing tests[unit and re
 
 Stay tuned to discover the latest news!
 
-## The poeple behind it
-Alessandro Spallina : creator (github.com/AlessandroSpallina)
+## The people behind it
+Alessandro Spallina : creator (https://github.com/AlessandroSpallina)
 
-Stefano Belli : main contributor (github.com/StefanoBelli)
+Stefano Belli : main contributor (https://github.com/StefanoBelli)
 
-Francesco : contributor (github.com/piFra)
+Francesco : contributor (https://github.com/piFra)
 
-Emanuele Pirruccio : contributor (github.com/etneo90)
+Emanuele Pirruccio : contributor (https://github.com/etneo90)
